@@ -11,7 +11,7 @@ The video started off creating a library package that could be include in other 
 
 https://github.com/cehendrie/muzik-dumpster/blob/master/setup.py
 
-Hopefully, most of the properties defined in setup.py and their values are self explanatory (we can discuss the find_packages() helper later). The entry_points property is used to define the name of the executable and the location of the main method to run.
+Hopefully, most of the parameters defined in the setup() method in setup.py and their values are self explanatory (we can discuss the find_packages() helper later). The entry_points property is the key parameter used to define the name of the executable and the location of the method to execute the app.
 
 entry_points={'console_scripts': ['mdump=muzikdumpster.muzikdumpster:main']}
 
