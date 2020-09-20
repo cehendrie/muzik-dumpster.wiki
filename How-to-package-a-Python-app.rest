@@ -50,8 +50,10 @@ This will now raise an error. The issue is minor since the app can now be run lo
 
 To package the app as a distributable executable, the following command is run (delete any "egg" information before generating the executable).
 
+```
 $ rm -rf muzik_dumpster.egg-info
 $ python setup.py sdist
+```
 
 This will generate a tar file with the application's version in the file name in the newly created dist directory. The tar file can then be used to install the application in the global namespace.
 
