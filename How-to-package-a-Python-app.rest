@@ -16,8 +16,9 @@ Hopefully, most of the parameters defined in the setup() method in setup.py and 
 entry_points={'console_scripts': ['mdump=muzikdumpster.muzikdumpster:main']}
 
 Once setup.py is created with the application's entry point, the application can be added to the local virtualenv to easy code changes and testing loop to continue with development.
-
+```
 $ sudo pip3 install -e .
+```
 
 Listing the Python packages will show the app exists the virtualenv name space.
 
